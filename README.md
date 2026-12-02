@@ -58,19 +58,19 @@
 | Documentação Workflow                                     | Não       | Não                              | Administração | processo Digital |
 
 
-| Relatórios Relatórios BIRT                               | Concluído | [[Documentação Workflow]] relacioando | Secretaria    | Departamento        |
-| -------------------------------------------------------- | --------- | ------------------------------------- | ------------- | ------------------- |
-| [[Comprovante de abertura - solicitação de solo brita]]  | sim       | Fluxo - Britas - agricultura      | Agricultura   | Agricultura         |
-| [[Comprovante de abertura - Cópia de prontuário médico]] | sim       | Cópia de Prontuário Médico        | Saúde         | SaúdeAdministrativo |
-| [[Comprovante de abertura - Solicitação de férias]]      | não       | Fluxo de férias                   | Administração | RH                  |
-| [[Relatório de Processos encerrados]]]                   | Sim       | não                                   | Administração | ProcessosDigitais   |
-| [[Relatório de Pendências]]                              | Sim       | não                                   | Administração | ProcessosDigitais   |
-| [[Relatório de Espelho Cadastral]]                       | Não       | Não                                   | Fazenda       | Tributação          |
-| [[Certidão negativa]]                                    | Não       | Não                                   | Fazenda       | Tributação          |
-| [[Certidão Positiva]]                                    | Não       | Não                                   | Fazenda       | Tributação          |
-| [[Certidão Positiva com Efeito de Negativa]]             | Não       | Não                                   | Fazenda       | Tributação          |
-| [[Guia de ITBI]]                                         | Não       | Não                                   | Fazenda       | Tributação          |
-| [[Quitação de ITBI]]                                     | Não       | Não                                   | Fazenda       | Tributação          |
+| Relatórios Relatórios BIRT                           | Concluído | Documentação Workflow relacioando | Secretaria    | Departamento        |
+| ---------------------------------------------------- | --------- | --------------------------------- | ------------- | ------------------- |
+| Comprovante de abertura - solicitação de solo brita  | sim       | Fluxo - Britas - agricultura      | Agricultura   | Agricultura         |
+| Comprovante de abertura - Cópia de prontuário médico | sim       | Cópia de Prontuário Médico        | Saúde         | SaúdeAdministrativo |
+| Comprovante de abertura - Solicitação de férias      | não       | Fluxo de férias                   | Administração | RH                  |
+| Relatório de Processos encerrados                    | Sim       | não                               | Administração | ProcessosDigitais   |
+| Relatório de Pendências                              | Sim       | não                               | Administração | ProcessosDigitais   |
+| Relatório de Espelho Cadastral                       | Não       | Não                               | Fazenda       | Tributação          |
+| Certidão negativa                                    | Não       | Não                               | Fazenda       | Tributação          |
+| Certidão Positiva                                    | Não       | Não                               | Fazenda       | Tributação          |
+| Certidão Positiva com Efeito de Negativa             | Não       | Não                               | Fazenda       | Tributação          |
+| Guia de ITBI                                         | Não       | Não                               | Fazenda       | Tributação          |
+| Quitação de ITBI                                     | Não       | Não                               | Fazenda       | Tributação          |
 
 | Atribuições Diversas                                            |
 | --------------------------------------------------------------- |
